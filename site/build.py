@@ -143,6 +143,12 @@ HUMAN_COPY = {
         "tagline": "Turn real call transcripts and reviews into a persona built on what actually drives buyers.",
         "prompt": "Use the buyer-personas skill to build a persona from these sales call transcripts.",
     },
+    "gbp-performance-audit": {
+        "title": "GBP Performance Audit",
+        "category": "Research",
+        "tagline": "Find out whether each Google Business Profile brings in the leads it should, and the one thing holding it back.",
+        "prompt": "Use the gbp-performance-audit skill to audit our client's Google Business Profiles.",
+    },
     "linkedin-guest-kit": {
         "title": "LinkedIn Guest Kit",
         "category": "Content Ops",
