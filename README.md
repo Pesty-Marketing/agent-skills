@@ -37,6 +37,7 @@ Update later by re-running the same command.
 | `ann-handley` | Create or audit marketing content with the Everybody Writes framework |
 | `ai-writing-tells` | Audit a draft for AI-writing tells and cut them, with a bundled checker script |
 | `buyer-personas` | Build decision-focused buyer personas from real inputs (5 Rings method) |
+| `gbp-performance-audit` | Diagnose whether each client Google Business Profile brings in the qualified leads it should, and name its one limiter |
 | `linkedin-guest-kit` | Turn an episode into a share kit a podcast guest will actually post — post options in their voice + portrait graphics with their face |
 | `pesty-asana-tasks` | Draft Pesty Asana tasks, incidents, and enhancements to the team standard and write them only after approval (works best with `pyramid-principle`) |
 | `pesty-design` | The default Pesty design system — colors, type, components, and UI kit for on-brand pages, prototypes, and interfaces |
