@@ -82,6 +82,13 @@ HUMAN_COPY = {
         "tagline": "Turn a case study, a blog article, or an SOP into a narrated, captioned motion-graphics video in the Pesty brand. Checks every number against the live page before export. Requires Node.js, Chrome, and ElevenLabs.",
         "prompt": "Use the pesty-video skill to make a video for this blog post: https://pestymarketing.com/ahrefs-dr4-pest-control/",
     },
+    "pesty-talking-head": {
+        "title": "Pesty Talking-Head Edits",
+        "category": "Content Ops",
+        "tagline": "Edit a raw talking-to-camera recording into a 16:9 YouTube video: pauses cut, speaker cut out beside motion graphics timed to their words, chapter cards, sound effects, captions file and chapter timestamps. You approve the plan and the visuals before it renders. Requires a Mac, Node.js, Chrome, and the Pesty Videos skill.",
+        "prompt": "Use the pesty-talking-head skill to edit my raw YouTube recording in ~/Movies/episode-12/raw.mp4.",
+        "install_skills": ["pesty-video", "pesty-talking-head"],
+    },
     "scr": {
         "title": "SCR Communication",
         "category": "Writing & Messaging",
