@@ -29,6 +29,7 @@ Update later by re-running the same command.
 | `animated-explainer` | Create narrated animated training videos with captions |
 | `pesty-explainer` | Create Pesty-branded marketing videos using the Animated Explainer engine |
 | `pesty-video` | Make narrated 16:9 Pesty videos — case studies, blog-article explainers, and SOP walkthroughs — with every number checked against the live page |
+| `pesty-talking-head` | Edit a raw talking-head recording into a long-form 16:9 YouTube video — jump cuts, speaker cut-out beside motion graphics, chapters, sound, captions (needs `pesty-video`, macOS) |
 | `scr` | Draft or review concise messages with Situation, Complication, and Resolution |
 | `pyramid-principle` | Lead with the answer and organize supporting arguments and evidence |
 | `presentation-structure` | Shape a presentation opening, body, and closing with SCQR and the Pyramid Principle |

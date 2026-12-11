@@ -940,6 +940,30 @@ footer p { margin: 0 0 var(--space-2); }
       <article class="skill-card">
         <div class="card-top">
           <span class="chip" style="color:var(--amber);background:var(--amber-dim)">Content Ops</span>
+          <code class="skill-slug">pesty-talking-head</code>
+        </div>
+        <h3 class="skill-title">Pesty Talking-Head Edits</h3>
+        <p class="skill-desc">Edit a raw talking-to-camera recording into a 16:9 YouTube video: pauses cut, speaker cut out beside motion graphics timed to their words, chapter cards, sound effects, captions file and chapter timestamps. You approve the plan and the visuals before it renders. Requires a Mac, Node.js, Chrome, and the Pesty Videos skill.</p>
+        <div class="prompt-row">
+          <div class="prompt-label">Try this prompt</div>
+          <div class="prompt-line">
+            <span id="prompt-skill-19" class="prompt-text">&ldquo;Use the pesty-talking-head skill to edit my raw YouTube recording in ~/Movies/episode-12/raw.mp4.&rdquo;</span>
+            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-19', this)">Copy</button>
+          </div>
+        </div>
+        <details class="skill-details">
+          <summary>Details &amp; solo install</summary>
+          <p class="detail-desc">Edits a raw talking-head recording into a long-form 16:9 YouTube video in the Pesty style. It jump-cuts the pauses, cuts the speaker out of their background and stands them on a textured stage beside motion graphics timed to their words (headlines, lists, numbers, profile cards, pipelines, roadmaps, screenshots), cuts back to plain camera on transitions, adds chapter cards, sound effects, an .srt and YouTube chapter timestamps. Use it for &quot;edit this YouTube video&quot;, &quot;edit my talking-head recording&quot;, &quot;make this raw video look like Kallaway / a modern YouTube edit&quot;, &quot;add b-roll and graphics to this recording&quot;, &quot;cut the pauses out of this video&quot;, even if the word &quot;skill&quot; never comes up. Needs a Mac (Apple Vision does the cut-out) and the pesty-video skill installed. Not for vertical 9:16 clips, narrated explainers with no on-camera speaker (use pesty-video), or the cookie-mailer sales videos.</p>
+          <p class="detail-refs">Ships with 4 reference guides the agent reads as it works.</p>
+          <div class="code-row">
+            <code id="cmd-skill-19" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;pesty-video&quot; &quot;pesty-talking-head&quot; -g</code>
+            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-19', this)">Copy</button>
+          </div>
+        </details>
+      </article>
+      <article class="skill-card">
+        <div class="card-top">
+          <span class="chip" style="color:var(--amber);background:var(--amber-dim)">Content Ops</span>
           <code class="skill-slug">pesty-video</code>
         </div>
         <h3 class="skill-title">Pesty Videos</h3>
@@ -947,8 +971,8 @@ footer p { margin: 0 0 var(--space-2); }
         <div class="prompt-row">
           <div class="prompt-label">Try this prompt</div>
           <div class="prompt-line">
-            <span id="prompt-skill-19" class="prompt-text">&ldquo;Use the pesty-video skill to make a video for this blog post: https://pestymarketing.com/ahrefs-dr4-pest-control/&rdquo;</span>
-            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-19', this)">Copy</button>
+            <span id="prompt-skill-20" class="prompt-text">&ldquo;Use the pesty-video skill to make a video for this blog post: https://pestymarketing.com/ahrefs-dr4-pest-control/&rdquo;</span>
+            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-20', this)">Copy</button>
           </div>
         </div>
         <details class="skill-details">
@@ -956,8 +980,8 @@ footer p { margin: 0 0 var(--space-2); }
           <p class="detail-desc">Makes premium narrated 16:9 videos in the Pesty brand. It covers case-study and client-results videos, explainer videos for Pesty blog articles, and SOP, training and internal tool walkthroughs. Each video is one HTML page with its own player, plus an MP4, an .srt and a poster. It has motion-graphic titles, counting metrics, flow diagrams, recreated app screens with camera zooms, a clicking cursor, spotlights, callouts and captions. The ElevenLabs voice-over is synced to the animation, and a claims gate checks every number against the live page. Use it for &quot;turn this case study into a video&quot;, &quot;make a video for this blog post&quot;, &quot;explainer video for the article on X&quot;, &quot;results video for &lt;client&gt;&quot;, &quot;SOP video&quot;, &quot;training or onboarding video&quot;, &quot;walkthrough of this tool&quot;, &quot;hacé un video&quot;, even if the word &quot;skill&quot; never comes up. Vertical social clips (9:16 / 1:1) and silent booth loops are out of scope.</p>
           <p class="detail-refs">Ships with 4 reference guides the agent reads as it works.</p>
           <div class="code-row">
-            <code id="cmd-skill-19" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;pesty-video&quot; -g</code>
-            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-19', this)">Copy</button>
+            <code id="cmd-skill-20" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;pesty-video&quot; -g</code>
+            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-20', this)">Copy</button>
           </div>
         </details>
       </article>
@@ -971,8 +995,8 @@ footer p { margin: 0 0 var(--space-2); }
         <div class="prompt-row">
           <div class="prompt-label">Try this prompt</div>
           <div class="prompt-line">
-            <span id="prompt-skill-20" class="prompt-text">&ldquo;Use the transcript-cleanup skill to clean this meeting transcript and flag wording we need to verify.&rdquo;</span>
-            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-20', this)">Copy</button>
+            <span id="prompt-skill-21" class="prompt-text">&ldquo;Use the transcript-cleanup skill to clean this meeting transcript and flag wording we need to verify.&rdquo;</span>
+            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-21', this)">Copy</button>
           </div>
         </div>
         <details class="skill-details">
@@ -980,8 +1004,8 @@ footer p { margin: 0 0 var(--space-2); }
           <p class="detail-desc">Use when a pasted or exported speech transcript is garbled — a live auto-transcription of a talk, a Gemini/Fathom meeting note with crosstalk, a recording that starts mid-sentence, names mangled by the recognizer — and the user wants a faithful cleaned version (&quot;run the usual transcript cleanup&quot;, &quot;clean this up&quot;, &quot;next transcript&quot;). Not for clean YouTube captions or articles (use yt-structure) and not for summaries.</p>
           <p class="detail-refs">Ships with 3 reference guides the agent reads as it works.</p>
           <div class="code-row">
-            <code id="cmd-skill-20" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;transcript-cleanup&quot; -g</code>
-            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-20', this)">Copy</button>
+            <code id="cmd-skill-21" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;transcript-cleanup&quot; -g</code>
+            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-21', this)">Copy</button>
           </div>
         </details>
       </article>
@@ -995,8 +1019,8 @@ footer p { margin: 0 0 var(--space-2); }
         <div class="prompt-row">
           <div class="prompt-label">Try this prompt</div>
           <div class="prompt-line">
-            <span id="prompt-skill-21" class="prompt-text">&ldquo;Use the youtube-thumbnails skill to make thumbnails for this episode: &lt;transcript&gt;&rdquo;</span>
-            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-21', this)">Copy</button>
+            <span id="prompt-skill-22" class="prompt-text">&ldquo;Use the youtube-thumbnails skill to make thumbnails for this episode: &lt;transcript&gt;&rdquo;</span>
+            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-22', this)">Copy</button>
           </div>
         </div>
         <details class="skill-details">
@@ -1004,8 +1028,8 @@ footer p { margin: 0 0 var(--space-2); }
           <p class="detail-desc">Build a complete YouTube title + thumbnail package from a video&#x27;s content — extract hooks from the transcript, write title/thumbnail-text combos, gate them for click-through potential, then generate photorealistic thumbnails with Google&#x27;s Nano Banana image models using real headshots and past thumbnails as style references. Invoke on &#x27;make a thumbnail&#x27;, &#x27;thumbnail for this episode/video&#x27;, &#x27;YouTube packaging&#x27;, &#x27;title ideas for this video&#x27;, &#x27;title and thumbnail ideas&#x27;, &#x27;generate thumbnails with nano banana&#x27;. Titles-only requests use Steps 1–2 and skip generation. Not for channel strategy audits or general-purpose image generation.</p>
           <p class="detail-refs">Ships with 1 reference guide the agent reads as it works.</p>
           <div class="code-row">
-            <code id="cmd-skill-21" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;youtube-thumbnails&quot; -g</code>
-            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-21', this)">Copy</button>
+            <code id="cmd-skill-22" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;youtube-thumbnails&quot; -g</code>
+            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-22', this)">Copy</button>
           </div>
         </details>
       </article>
@@ -1019,16 +1043,16 @@ footer p { margin: 0 0 var(--space-2); }
         <div class="prompt-row">
           <div class="prompt-label">Try this prompt</div>
           <div class="prompt-line">
-            <span id="prompt-skill-22" class="prompt-text">&ldquo;Use the yt-structure skill to structure this YouTube video: &lt;link&gt;&rdquo;</span>
-            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-22', this)">Copy</button>
+            <span id="prompt-skill-23" class="prompt-text">&ldquo;Use the yt-structure skill to structure this YouTube video: &lt;link&gt;&rdquo;</span>
+            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-23', this)">Copy</button>
           </div>
         </div>
         <details class="skill-details">
           <summary>Details &amp; solo install</summary>
           <p class="detail-desc">Use when turning a YouTube video, talk, podcast, or web article into a clean, citable Markdown document for an LLM knowledge library or RAG/OKF bundle — triggers like &quot;transcribe and structure this video&quot;, &quot;structure this transcript&quot;, &quot;add this talk/article to the library&quot;. Covers pulling captions, faithful structuring, and editor&#x27;s-note / [?] flagging.</p>
           <div class="code-row">
-            <code id="cmd-skill-22" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;yt-structure&quot; -g</code>
-            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-22', this)">Copy</button>
+            <code id="cmd-skill-23" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;yt-structure&quot; -g</code>
+            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-23', this)">Copy</button>
           </div>
         </details>
       </article>
@@ -1042,8 +1066,8 @@ footer p { margin: 0 0 var(--space-2); }
         <div class="prompt-row">
           <div class="prompt-label">Try this prompt</div>
           <div class="prompt-line">
-            <span id="prompt-skill-23" class="prompt-text">&ldquo;Use the pesty-asana-tasks skill to log a ticket: the homepage quote form on our client&#x27;s site isn&#x27;t sending leads.&rdquo;</span>
-            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-23', this)">Copy</button>
+            <span id="prompt-skill-24" class="prompt-text">&ldquo;Use the pesty-asana-tasks skill to log a ticket: the homepage quote form on our client&#x27;s site isn&#x27;t sending leads.&rdquo;</span>
+            <button class="copy-btn" type="button" onclick="copyCmd('prompt-skill-24', this)">Copy</button>
           </div>
         </div>
         <details class="skill-details">
@@ -1051,8 +1075,8 @@ footer p { margin: 0 0 var(--space-2); }
           <p class="detail-desc">Create, update, or comment on Pesty Marketing Asana tasks, including website incident and website enhancement tickets. Use whenever someone asks to make a task or ticket, log something in Asana, file an incident, update or reassign an Asana task, or comment on one, even if they don&#x27;t mention best practices. Not for reading Asana to prepare meetings or reports.</p>
           <p class="detail-refs">Ships with 4 reference guides the agent reads as it works.</p>
           <div class="code-row">
-            <code id="cmd-skill-23" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;pyramid-principle&quot; &quot;pesty-asana-tasks&quot; -g</code>
-            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-23', this)">Copy</button>
+            <code id="cmd-skill-24" class="code-block">npx skills add Pesty-Marketing/agent-skills --skill &quot;pyramid-principle&quot; &quot;pesty-asana-tasks&quot; -g</code>
+            <button class="copy-btn" type="button" onclick="copyCmd('cmd-skill-24', this)">Copy</button>
           </div>
         </details>
       </article>
