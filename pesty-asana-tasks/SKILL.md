@@ -32,8 +32,8 @@ If the user shares a Slack thread, an email or notes **without** asking for task
 | Standard | Content, SEO, account-management or other work that isn't a website defect or website change | `[TAG] Action-oriented description` |
 | Website Incident | Something on the website is **broken**: a page, form, feature or integration doesn't work as intended | `[TAG] P# \| Short, observable description of the problem` |
 | Website Enhancement | The client wants something on the website **added or improved**. Nothing is broken | `[TAG] P4 \| Short description of what's being added or changed` |
-| Update | Changing a task that already exists | Keep the title format the task already uses |
-| Comment | Reporting progress or an outcome on an existing task | — |
+| Update | Changing the fixed details of a task that already exists: its scope, fields, assignee or due date | Keep the title format the task already uses |
+| Comment | Reporting progress, an outcome, a decision or any other news on an existing task. This is the usual way to update a task | — |
 
 For an incident, read [references/incident-template.md](references/incident-template.md) before drafting. For an enhancement, read [references/enhancement-template.md](references/enhancement-template.md). Before any write, read [references/asana-formatting.md](references/asana-formatting.md), because Asana rejects or garbles most HTML.
 
@@ -93,6 +93,13 @@ Format it so a person can scan it: short `##` headings, bullet lists, numbered s
 
 [references/example.md](references/example.md) shows a complete ticket written this way. Read it when drafting an incident or enhancement description.
 
+**Comment, or edit the description?** When a task needs an update, add a comment. Don't edit the description. The two do different jobs:
+
+- **The description** is the reference for the work itself: what to do, why, the links and the Done-when conditions. It stays true for as long as the task is open.
+- **Comments** are the dated record of what happened: progress, findings, decisions, questions and answers.
+
+Edit the description only when the work itself has changed, for example when the scope changes or a link in it is wrong. Then also add a comment that says what changed and why, because a description edit doesn't tell anyone that something is different.
+
 **Comments.** After multi-step work on a task, post **one** comment at the end that says what was done and what happens next. Don't post one comment per step: readers then have to piece the current state together. Comments go through the approval gate too.
 
 ## Fields and placement
@@ -109,6 +116,7 @@ Format it so a person can scan it: short `##` headings, bullet lists, numbered s
 - [ ] Incident or enhancement titles have `P# |` and no `[Website Incident]` or `[Website Enhancement]`.
 - [ ] Findings at different severities are in separate tickets, and the user chose subtasks or separate tasks.
 - [ ] The description leads with the main point, is easy to scan, and is safe for the client to read.
+- [ ] News about an existing task is a comment. The description changes only if the work itself changed.
 - [ ] Every link opens for any teammate. There are no links to the user's email, private DMs, unshared files or local paths.
 - [ ] The template was used for an incident or enhancement, and every field that can be decided is filled in.
 - [ ] The markup follows [references/asana-formatting.md](references/asana-formatting.md).
